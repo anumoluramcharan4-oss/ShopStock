@@ -1,0 +1,10 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "env": { "EXPO_PUBLIC_MODE": "demo" },
+      "android": { "buildType": "apk" }
+    },
+    "production": { "env": { "EXPO_PUBLIC_MODE": "production" } }
+  }
+}

@@ -2,13 +2,13 @@
   "expo": {
     "name": "Shop Stock",
     "slug": "shop-stock",
-    "platforms": [
-      "android"
-    ],
+    "icon": "./assets/shop-mark.png",
+    "platforms": ["android", "web"],
     "android": {
       "package": "in.brave.shopstock"
     },
     "orientation": "portrait",
-    "version": "0.1.0"
+    "version": "0.1.0",
+    "plugins": ["expo-sqlite", "expo-secure-store", "expo-sharing", "expo-font"]
   }
 }
